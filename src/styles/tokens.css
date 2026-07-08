@@ -1,0 +1,79 @@
+/* Mozaic Design System — ADEO brand preset.
+   Values extracted from @mozaic-ds/tokens (build/adeo). Do not hand-edit hex values;
+   if the design system version bumps, regenerate from the tokens package. */
+:root {
+  /* Base colors */
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #eaedef;
+  --color-bg-secondary-inverse: #082435;
+  --color-bg-accent: #d9f0f3;
+  --color-bg-accent-inverse: #007783;
+  --color-bg-disabled: #d9d9d9;
+  --color-surface-hover: #f7f8f9;
+
+  --color-border-primary: #cdd4d8;
+  --color-border-secondary: #92a2a9;
+  --color-border-tertiary: #264653;
+
+  --color-text-primary: #000000;
+  --color-text-secondary: #404040;
+  --color-text-tertiary: #666666;
+  --color-text-inverse: #ffffff;
+  --color-text-accent: #007783;
+  --color-text-accent-strong: #006974;
+  --color-text-disabled: #737373;
+
+  /* Brand / semantic */
+  --color-navy: #082435;
+  --color-primary: #405d68;
+  --color-primary-hover: #264653;
+  --color-primary-active: #082435;
+  --color-accent: #007783;
+  --color-accent-hover: #006974;
+  --color-danger: #c61112;
+  --color-danger-hover: #8c0003;
+  --color-btn-outline-text: #264653;
+
+  /* AI (mapped to Mozaic "tips" callout palette) */
+  --color-ai: #5548c8;
+  --color-ai-bg: #e9e8f8;
+  --color-ai-border: #c9c4ef;
+
+  /* Status badges */
+  --color-info-bg: #e1f3f9;    --color-info-border: #a7d9ed;    --color-info-dot: #0b96cc;
+  --color-success-bg: #ebf5de; --color-success-border: #c5e39e; --color-success-dot: #3f9e10;
+  --color-error-bg: #fdeaea;   --color-error-border: #f8bcbb;   --color-error-dot: #ea302d;
+  --color-warning-bg: #fdf1e8; --color-warning-border: #f8d2b3; --color-warning-dot: #ea7315;
+  --color-neutral-bg: #f2f2f2; --color-neutral-border: #cccccc; --color-neutral-dot: #808080;
+
+  /* Radii */
+  --radius-s: 4px;
+  --radius-m: 8px;
+  --radius-l: 16px;
+  --radius-full: 999px;
+
+  /* Spacing scale */
+  --space-050: 4px;
+  --space-100: 8px;
+  --space-150: 12px;
+  --space-200: 16px;
+  --space-250: 20px;
+  --space-300: 24px;
+  --space-400: 32px;
+
+  /* Typography */
+  --font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --fs-50: 12px;
+  --fs-100: 14px;
+  --fs-150: 16px;
+  --fs-200: 18px;
+  --fs-300: 24px;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-bold: 700;
+
+  --shadow-drawer: -6px 0 24px rgba(0, 0, 0, 0.25);
+  --shadow-modal: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --shadow-popover: 0 8px 28px rgba(0, 0, 0, 0.25);
+  --topbar-height: 56px;
+}
